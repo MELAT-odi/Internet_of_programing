@@ -1,187 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Media and Interests | Melat Endalamaw</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Media and Interests | Melat Endalamaw</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-    <h1>My Media &amp; Interests</h1>
 
-    <p>
-        Exploring technology, discovering new ideas, and learning
-        about software development and artificial intelligence.
-    </p>
+    <header class="top-header">
+        <p>ME. / PERSONAL PORTFOLIO</p>
+        <p>LEARNING · CREATING · GROWING</p>
+    </header>
 
-    <nav>
-        <a href="home.html">Home</a> |
-        <a href="about.html">About Me</a> |
-        <a href="skills.html">Skills &amp; Education</a> |
-        <a href="projects.html">Projects &amp; Achievements</a> |
-        <a href="media.html">My Media &amp; Interests</a> |
-        <a href="contact.html">Contact Me</a>
-    </nav>
-</header>
+    <div class="navigation">
+        <p class="logo"><strong>ME.</strong></p>
 
-<main>
+        <nav class="header-nav">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="skill.html">Skills &amp; Education</a>
+            <a href="project.html">Projects &amp; Achievements</a>
+            <a href="Media.html">My Media &amp; Interests</a>
+            <a href="contact.html">Contact Me</a>
+        </nav>
+    </div>
 
-    <section>
-        <h2>My Favourite Music</h2>
+    <main>
 
-        <p>
-            Music helps me relax, refresh my mind, and stay motivated
-            while studying, programming, or working on projects.
-            Below is an example of an HTML audio player.
-        </p>
+        <section class="page-intro">
+            <h1>My Media &amp; Interests</h1>
+            <p>
+                Exploring technology, discovering new ideas, and learning
+                about software development and artificial intelligence.
+            </p>
+        </section>
 
-        <audio controls>
-            <source src="media/favourite-song.mp3" type="audio/mpeg">
-            <source src="media/favourite-song.ogg" type="audio/ogg">
+        <section class="favourite-music">
+            <h2>My Favourite Music</h2>
 
-            Your browser does not support the audio element.
-        </audio>
+            <p>
+                Music helps me relax, refresh my mind, and stay motivated
+                while studying, programming, or working on projects.
+                Below is an example of an HTML audio player.
+            </p>
 
-        <p>
-            Add an audio file you have permission to use to the
-            media folder and name it favourite-song.mp3.
-        </p>
-    </section>
+            <audio controls loop>
+                <source src="media/favourite-song.mp3" type="audio/mpeg">
+                <source src="media/favourite-song.ogg" type="audio/ogg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
 
-    <hr>
+        <hr>
 
-    <section>
-        <h2>My Favourite Videos</h2>
+        <section class="favourite-videos">
+            <h2>My Favourite Videos</h2>
 
-        <h3>A Video from My Collection</h3>
+            <h3>A Video from My Collection</h3>
 
-        <video controls width="500">
-            <source src="media/my-video.mp4" type="video/mp4">
-            <source src="media/my-video.webm" type="video/webm">
+            <video controls>
+                <source src="media/my-video.mp4" type="video/mp4">
+                Your browser does not support this video.
+            </video>
 
-            Your browser does not support the video element.
-        </video>
+            <p>
+                I enjoy watching technology-related videos, programming
+                tutorials, project demonstrations, and videos about
+                artificial intelligence and innovation.
+            </p>
+        </section>
 
-        <p>
-            I enjoy watching technology-related videos, programming
-            tutorials, project demonstrations, and videos about
-            artificial intelligence and innovation.
-        </p>
+        <hr>
 
-        <p>
-            Add your video file to the media folder and name it
-            my-video.mp4.
-        </p>
-    </section>
+        <section class="youtube-learning">
+            <h2>Learn from YouTube</h2>
 
-    <hr>
+            <p>
+                YouTube is one of the platforms I use to explore new
+                technologies, understand programming concepts, and
+                improve my technical knowledge through practical tutorials.
+            </p>
 
-    <section>
-        <h2>Learn from YouTube</h2>
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube-nocookie.com/embed/qz0aGYrrlhU"
+                title="HTML Tutorial Video"
+                allowfullscreen>
+            </iframe>
 
-        <p>
-            YouTube is one of the platforms I use to explore new
-            technologies, understand programming concepts, and
-            improve my technical knowledge through practical tutorials.
-        </p>
+            <p>
+                Visit
+                <a href="https://www.youtube.com/">YouTube</a>
+                to discover more educational videos about programming,
+                data science, and artificial intelligence.
+            </p>
+        </section>
 
-        <iframe
-            width="560"
-            height="315"
-            src="https://www.youtube-nocookie.com/embed/qz0aGYrrlhU"
-            title="HTML Tutorial Video"
-            allowfullscreen>
-        </iframe>
+        <section class="topics">
+            <h2>Topics I Enjoy Exploring</h2>
 
-        <p>
-            Visit
-            <a href="https://www.youtube.com/">
-                YouTube
-            </a>
-            to discover more educational videos about programming,
-            data science, and artificial intelligence.
-        </p>
-    </section>
+            <ul>
+                <li>
+                    Technology and Innovation
+                    <ul>
+                        <li>Artificial Intelligence and Machine Learning</li>
+                        <li>Data Science and Data Analytics</li>
+                        <li>Software and Web Development</li>
+                    </ul>
+                </li>
 
-    <section>
-        <h2>Topics I Enjoy Exploring</h2>
+                <li>
+                    Personal Development
+                    <ul>
+                        <li>Problem Solving and Critical Thinking</li>
+                        <li>Communication and Teamwork</li>
+                        <li>Continuous Learning and Self-Improvement</li>
+                    </ul>
+                </li>
 
-        <ul>
-            <li>
-                Technology and Innovation
-                <ul>
-                    <li>Artificial Intelligence and Machine Learning</li>
-                    <li>Data Science and Data Analytics</li>
-                    <li>Software and Web Development</li>
-                </ul>
-            </li>
+                <li>
+                    Reading and Learning
+                    <ul>
+                        <li>Reading Technology and Programming Books</li>
+                        <li>Exploring New Technologies and Ideas</li>
+                        <li>Learning Through Practical Projects</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
 
-            <li>
-                Personal Development
-                <ul>
-                    <li>Problem Solving and Critical Thinking</li>
-                    <li>Communication and Teamwork</li>
-                    <li>Continuous Learning and Self-Improvement</li>
-                </ul>
-            </li>
+        <section class="learning-resources">
+            <h2>Useful Learning Resources</h2>
 
-            <li>
-                Reading and Learning
-                <ul>
-                    <li>Reading Technology and Programming Books</li>
-                    <li>Exploring New Technologies and Ideas</li>
-                    <li>Learning Through Practical Projects</li>
-                </ul>
-            </li>
-        </ul>
-    </section>
+            <p>
+                These websites help me improve my programming skills,
+                explore data science, and learn about artificial intelligence.
+            </p>
 
-    <section>
-        <h2>Useful Learning Resources</h2>
+            <ul>
+                <li>
+                    <a href="https://docs.python.org/3/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Python Official Documentation
+                    </a>
+                </li>
 
-        <p>
-            These websites help me improve my programming skills,
-            explore data science, and learn about artificial intelligence.
-        </p>
+                <li>
+                    <a href="https://pandas.pydata.org/docs/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Pandas Documentation for Data Analysis
+                    </a>
+                </li>
 
-        <ul>
-            <li>
-                <a href="https://docs.python.org/3/"
-                target="_blank"
-                rel="noopener noreferrer">
-                    Python Official Documentation
-                </a>
-            </li>
+                <li>
+                    <a href="https://www.youtube.com/@programmingwithmosh"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Programming with Mosh – YouTube Tutorials
+                    </a>
+                </li>
+            </ul>
+        </section>
 
-            <li>
-                <a href="https://pandas.pydata.org/docs/"
-                target="_blank"
-                rel="noopener noreferrer">
-                    Pandas Documentation for Data Analysis
-                </a>
-            </li>
+    </main>
 
-            <li>
-                <a href="https://www.youtube.com/@programmingwithmosh"
-                target="_blank"
-                rel="noopener noreferrer">
-                    Programming with Mosh – YouTube Tutorials
-                </a>
-            </li>
-        </ul>
-    </section>
+    <footer>
+        <p>&copy; 2026 Melat Endalamaw. Personal website.</p>
+        <p>Stay curious. Keep learning. Build something meaningful.</p>
 
-</main>
+        <div class="footer-links">
+            <a href="home.html">Return to Home</a>
+            <a href="contact.html">Contact Me</a>
+        </div>
+    </footer>
 
-<footer>
-    <p>&copy; 2026 Melat Endalamaw. Personal website.</p>
-
-    <p>Stay curious. Keep learning. Build something meaningful.</p>
-
-    <p>
-        <a href="home.html">Return to Home</a> |
-        <a href="contact.html">Contact Me</a>
-    </p>
-</footer>
 </body>
 </html>
