@@ -4,29 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skills and Education | Melat Endalamaw</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>My Skills &amp; Education</h1>
-        <p>My academic journey, technical skills, and continuous learning in technology.</p>
-
-        <nav>
-            <a href="home.html">Home</a> |
-            <a href="about.html">About Me</a> |
-            <a href="skills.html">Skills &amp; Education</a> |
-            <a href="projects.html">Projects &amp; Achievements</a> |
-            <a href="media.html">My Media &amp; Interests</a> |
-            <a href="contact.html">Contact Me</a>
-        </nav>
+    <header class="top-header">
+        <p>ME. / PERSONAL PORTFOLIO</p>
+        <p>LEARNING · CREATING · GROWING</p>
     </header>
 
+    <div class="navigation">
+        <p class="logo"><strong>ME.</strong></p>
+        <nav class="header-nav">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="skill.html">Skills & Education</a>
+            <a href="project.html">Projects & Achievements</a>
+            <a href="Media.html">My Media & Interests</a>
+            <a href="contact.html">Contact Me</a>
+        </nav>
+    </div>
+
     <main>
+        <section class="page-intro">
+            <h1>My Skills & Education</h1>
+            <p>
+                My academic journey, technical skills, and continuous
+                learning in technology.
+            </p>
+        </section>
 
-        <section>
+        <section class="education">
             <h2>My Education</h2>
-
-            <table border="1">
+            <table>
                 <caption>My Educational Background</caption>
                 <thead>
                     <tr>
@@ -52,10 +62,9 @@
             </table>
         </section>
 
-        <section>
+        <section class="technical-skills">
             <h2>My Technical Skills</h2>
-
-            <table border="1">
+            <table>
                 <caption>Skills I Am Developing</caption>
                 <thead>
                     <tr>
@@ -79,7 +88,7 @@
                     </tr>
 
                     <tr>
-                        <td>HTML &amp; CSS</td>
+                        <td>HTML & CSS</td>
                         <td>Beginner</td>
                         <td>Building Web Pages</td>
                     </tr>
@@ -99,16 +108,22 @@
             </table>
         </section>
 
-        <section>
+        <section class="learning-progress">
             <h2>My Learning Progress</h2>
 
-            <p>Python and Data Analysis Learning Progress:</p>
-            <progress value="60" max="100">60%</progress>
-            <span>60%</span>
+            <div class="progress-item">
+                <p>Python and Data Analysis Learning Progress:</p>
 
-            <p>Confidence in Programming Skills:</p>
-            <meter min="0" max="10" value="6">6 out of 10</meter>
-            <span>6 out of 10</span>
+                <progress value="60" max="100">60%</progress>
+                <span>60%</span>
+            </div>
+
+            <div class="progress-item">
+                <p>Confidence in Programming Skills:</p>
+
+                <meter min="0" max="10" value="6">6 out of 10</meter>
+                <span>6 out of 10</span>
+            </div>
 
             <p>
                 These values are examples of my learning progress and
@@ -116,9 +131,9 @@
             </p>
         </section>
 
-        <section>
+        <section class="learning-concepts">
             <h2>What I Am Learning</h2>
-
+            
             <dl>
                 <dt><strong>Python Programming</strong></dt>
                 <dd>
@@ -140,13 +155,13 @@
 
                 <dt><strong>Machine Learning</strong></dt>
                 <dd>
-                    A branch of artificial intelligence that enables computers
-                    to learn patterns from data and make predictions.
+                    A branch of artificial intelligence that enables
+                    computers to learn patterns from data and make predictions.
                 </dd>
             </dl>
         </section>
 
-        <section>
+        <section class="learning-plan">
             <h2>My Learning Plan</h2>
 
             <details>
@@ -178,7 +193,7 @@
             </details>
         </section>
 
-        <section>
+        <section class="learning-resources">
             <h2>Useful Learning Resources</h2>
 
             <ul>
@@ -206,10 +221,11 @@
 
     <footer>
         <p>&copy; 2026 Melat Endalamaw. Personal website.</p>
-        <p>
-            <a href="home.html">Return to Home</a> |
+
+        <div class="footer-links">
+            <a href="home.html">Return to Home</a>
             <a href="contact.html">Contact Me</a>
-        </p>
+        </div>
     </footer>
 
 </body>
